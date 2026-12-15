@@ -48,4 +48,4 @@ The numbers and trace are synthetic. This is not a payments-domain claim; it's a
 ---
 
 **Isaac Maya** — QA · Agentic AI · Data Quality
-📧 theisaacmaya@icloud.com · 💼 [LinkedIn](https://linkedin.com/in/isaac-maya) · 🔗 [Source](https://github.com/isaac-maya/transaction-qa-evidence) · 📝 [Essays](https://isaac-maya.github.io/essays/)
+📧 theisaacmaya@gmail.com · 💼 [LinkedIn](https://linkedin.com/in/isaac-maya) · 🔗 [Source](https://github.com/isaac-maya/transaction-qa-evidence) · 📝 [Essays](https://isaac-maya.github.io/essays/)

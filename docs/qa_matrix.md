@@ -1,8 +1,8 @@
-# Mastercard Transaction QA Add-On
+# Transaction QA Evidence
 
 ## QA Matrix
 
-This is a compact transaction-quality evidence sample for synthetic transaction `TXN-2026-0412-8841`. The raw trace and QA classification table live in [`sample_failure_trace.md`](sample_failure_trace.md); this file evaluates the same transaction across six QA dimensions and recommends a release action. The pack is deliberately narrow and does not claim Mastercard domain expertise; it shows validation rigor, traceability, and manager-readable defect communication.
+This is a compact transaction-quality evidence sample for synthetic transaction `TXN-2026-0412-8841`. The raw trace and QA classification table live in [`sample_failure_trace.md`](sample_failure_trace.md); this file evaluates the same transaction across six QA dimensions and recommends a release action. The pack is deliberately narrow and does not claim domain expertise; it shows validation rigor, traceability, and manager-readable defect communication.
 
 ## What It Demonstrates In 30 Seconds
 
